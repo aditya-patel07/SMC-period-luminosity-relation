@@ -88,13 +88,13 @@ ax["A"].set_title("SMC Cone Search (1.5 deg radius)")
 ax["B"].hist(ratio_values1, bins=100, range=(0,0.0003), color='k')
 ax["B"].set_xlabel("Period_error/Period")
 ax["B"].set_ylabel("Count")
-ax["B"].set_title("Fractional Period Error")
+ax["B"].set_title("Fractional Error in Period")
 
 
 ax["C"].hist(ratio_values2, bins=200, color='k')
 ax["C"].set_xlabel("Mag_error/Mag")
 ax["C"].set_ylabel("Count")
-ax["C"].set_title("Fractional Apparent Magnitude Error")
+ax["C"].set_title("Fractional Error in Apparent Magnitude")
 
 ax["D"].hist(ratio_values, bins=300, color='k')
 ax["D"].set_xlabel("Parallax/Parallax_error")

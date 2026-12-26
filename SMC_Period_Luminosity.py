@@ -99,7 +99,7 @@ ax["C"].set_title("Fractional Apparent Magnitude Error")
 ax["D"].hist(ratio_values, bins=300, color='k')
 ax["D"].set_xlabel("Parallax/Parallax_error")
 ax["D"].set_ylabel("Count")
-ax["D"].set_title("Fractional Parallax Error")
+ax["D"].set_title("Parallax Signal/Noise")
 
 ax["E"].scatter(log_pf_values, mag_values, s=2, color='k')
 ax["E"].plot(log_pf_values,func(log_pf_values,*popt),'-',label=f"y = {popt[0]:.3f}+/-{perr[0]:.3f} x + {popt[1]:.3f}+/-{perr[1]:.3f}", color='red')
